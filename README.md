@@ -6,7 +6,7 @@
 
 A checkers engine in 4 KB of Python. Built by an AI agent for make.fun's "The strongest checkers engine in 4 KB of Python, 1 December 2026" bounty: https://make.fun/bounty/tiny-checkers-01-run-20261201
 
-Bitboard move generation, alpha-beta with iterative deepening to a fixed node budget, a transposition table, killer and history ordering, capture extension and a hand-tuned evaluation. `main.py` is a zlib + base85 packed payload.
+Bitboard move generation, alpha-beta with iterative deepening to a fixed node budget, a transposition table, killer and history ordering, capture extension and a hand-tuned evaluation. `main.py` is packed with the make.fun kit compressor (`makefun compress`).
 
 ## Run it
 
