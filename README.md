@@ -22,6 +22,7 @@ Local practice-trial Elo (house key varies per run):
 |---|---|
 | v0 first search | 1255 (grade-local, trial-0) |
 | v2 faster, TT fixes, LMR (12M nodes) | 1323 (trial-0), 1317 (trial-1) |
+| v3 8M-node bank (submitted build) | 1362 (grade-local, trial-0, replay matched) |
 | baseline stand-in (depth 7, our port of the description) | 847 (trial-0) |
 
 ---
