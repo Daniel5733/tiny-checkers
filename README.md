@@ -16,8 +16,13 @@ MAKEFUN_ENV_URL=http://127.0.0.1:8080 python3 main.py
 
 ## Scores
 
-| version | practice trial-0 Elo (local) |
+Local practice-trial Elo (house key varies per run):
+
+| version | Elo |
 |---|---|
+| v0 first search | 1255 (grade-local, trial-0) |
+| v2 faster, TT fixes, LMR (12M nodes) | 1323 (trial-0), 1317 (trial-1) |
+| baseline stand-in (depth 7, our port of the description) | 847 (trial-0) |
 
 ---
 
